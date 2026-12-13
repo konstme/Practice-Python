@@ -5,35 +5,39 @@ from dataclasses import dataclass
 class Vehicle:
     brand: str
 
-    def description(self) -> str:
-        return f"Транспорт марки {self.brand}"
+    def description(self):
+        return f'Транспорт марки {self.brand}'
 
 
 @dataclass
 class Car(Vehicle):
     seats: int
 
-    def description(self) -> str:
-        return f"Автомобиль {self.brand}: {self.seats} мест"
+    def description(self):
+        return f'Автомобиль {self.brand}: {self.seats} мест'
 
 
 @dataclass
 class Bicycle(Vehicle):
     gears: int
 
-    def description(self) -> str:
-        return f"Велосипед {self.brand}: {self.gears} передач"
+    def description(self):
+        return f'Велосипед {self.brand}: {self.gears} передач'
 
 
 @dataclass
 class Boat(Vehicle):
     capacity: int
 
-    def description(self) -> str:
-        return f"Лодка {self.brand}: вместимость {self.capacity} человек"
+    def description(self):
+        return f'Лодка {self.brand}: вместимость {self.capacity} человек'
 
 
-if __name__ == "__main__":
-    vehicles: list[Vehicle] = [Car("Toyota", 5), Bicycle("Trek", 21), Boat("Yamaha", 6)]
+if __name__ == '__main__':
+    vehicles: list[Vehicle] = [
+        Car('Toyota', 5),
+        Bicycle('Trek', 21),
+        Boat('Yamaha', 6),
+    ]
     for vehicle in vehicles:
         print(vehicle.description())

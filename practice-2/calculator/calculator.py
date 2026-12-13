@@ -1,10 +1,10 @@
-def add_numbers(a: float, b: float) -> float:
+def add_numbers(a, b):
     """Возвращает сумму двух чисел."""
     return a + b
 
 
-def divide(a: float, b: float) -> float:
+def divide(a, b):
     """Вернуть частное; при нулевом делителе вызвать ValueError."""
     if b == 0:
-        raise ValueError("Делить на ноль нельзя.")
+        raise ValueError('Делить на ноль нельзя.')
     return a / b
